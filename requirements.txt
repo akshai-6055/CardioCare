@@ -1,0 +1,13 @@
+# CardioCare AI - Required Dependencies for Google Colab & Local Environments
+scikit-learn>=1.2.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+gradio>=4.0.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+transformers>=4.35.0
+torch>=2.0.0
+google-generativeai>=0.4.0
+joblib>=1.3.0
