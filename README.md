@@ -1,11 +1,7 @@
-# 🫀 CardioCare AI: Integrated Machine Learning & Grounded Generative AI Assistant
-> **Combined Practical Assignment:** Machine Learning + Generative AI & Applied AI  
-> **MCA Programme | Standardized Assessment Rubric (100 Marks Total)**  
-> **Deliverable:** Google Colab Jupyter Notebook + Integrated Web UI + Formal Technical Report  
-
+#  CardioCare AI: Integrated Machine Learning & Grounded Generative AI Assistant
 ---
 
-## 🌟 Project Overview
+##  Project Overview
 CardioCare AI bridges the gap between predictive machine learning and clinical patient health literacy:
 1. **Tier 1 (Predictive ML):** A tuned Random Forest Classifier trained on the Cleveland Heart Disease benchmark that predicts cardiovascular risk with high sensitivity (Recall = 85.7%, ROC-AUC = 0.89) and extracts individual patient risk drivers.
 2. **Tier 2 (Grounded Generative AI):** A Retrieval-Augmented Generation (RAG) system utilizing `sentence-transformers/all-MiniLM-L6-v2` dense embeddings to query official American Heart Association (AHA) and CDC clinical guidelines.
@@ -14,7 +10,7 @@ CardioCare AI bridges the gap between predictive machine learning and clinical p
 
 ---
 
-## 📁 Repository & Folder Structure
+##  Repository & Folder Structure
 ```
 healthcare_microproject/
 ├── CardioCare_ML_GenAI_Healthcare_Project.ipynb  # Primary deliverable: Colab-ready notebook (30 cells)
@@ -26,7 +22,7 @@ healthcare_microproject/
 
 ---
 
-## 🚀 How to Run in Google Colab (One-Click Setup)
+##  How to Run in Google Colab (One-Click Setup)
 
 1. Open **[Google Colab](https://colab.research.google.com)** in your web browser.
 2. Click **File** $\rightarrow$ **Upload notebook**.
@@ -43,7 +39,7 @@ healthcare_microproject/
 
 ---
 
-## 💻 How to Run Locally
+##  How to Run Locally
 
 If you wish to run the project on your local machine:
 
@@ -61,7 +57,7 @@ Open your browser and navigate to `http://127.0.0.1:7860`.
 
 ---
 
-## 📋 Rubric Compliance Checklist (100 Marks Total)
+##  Rubric Compliance Checklist (100 Marks Total)
 
 | Section & Rubric Criterion | Marks | Evidence Provided in Project |
 | :--- | :--- | :--- |
@@ -78,7 +74,7 @@ Open your browser and navigate to `http://127.0.0.1:7860`.
 
 ---
 
-## 🧪 Included Test Cases
+##  Included Test Cases
 
 ### Test Case 1: Healthy Low-Risk Profile
 * **Patient:** 42-year-old female, Resting BP: 115 mmHg, Cholesterol: 180 mg/dl, Max HR: 175 bpm, ST Depression: 0.2 mm.
