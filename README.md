@@ -57,23 +57,6 @@ Open your browser and navigate to `http://127.0.0.1:7860`.
 
 ---
 
-##  Rubric Compliance Checklist (100 Marks Total)
-
-| Section & Rubric Criterion | Marks | Evidence Provided in Project |
-| :--- | :--- | :--- |
-| **1. Problem Definition and Design** | **10** | Clinical motivation, target users, dual ML + RAG architecture justification, non-diagnostic scope stated. |
-| **2. Dataset and Preprocessing** | **10** | UCI Cleveland dataset, 14 feature explanations, clean missing value imputation, strict 80/20 train-test split before scaling (no data leakage). |
-| **3. ML Implementation** | **15** | Baseline Logistic Regression and primary Random Forest Classifier with 150 trees, stratified 5-fold cross-validation. |
-| **4. ML Evaluation and Interpretation** | **15** | Accuracy, Precision, Recall, Specificity, F1, ROC-AUC curve, Confusion Matrix heatmap, Gini feature importance analysis. |
-| **5. Generative AI Implementation** | **15** | Curated AHA/CDC clinical corpus, Sentence Transformers embeddings (`all-MiniLM-L6-v2`), cosine vector retrieval, multi-backend LLM support. |
-| **6. ML–GenAI Integration** | **15** | Real functional coupling: ML probability and patient-specific risk drivers dynamically construct prompts and query the RAG store. |
-| **7. Application, Testing & Usability** | **5** | Interactive Gradio Web App with sliders, risk gauges, educational plans, and doctor consultation questions. |
-| **8. Robust Testing & Responsible AI** | **5** | 3 Test Cases (Low Risk, High Risk, Out-of-bounds/Insufficient evidence edge case), bias discussion, privacy safeguards. |
-| **9. Report & Technical Documentation** | **5** | Full 10-section structured academic report (`PROJECT_REPORT.md`) with architecture diagram and references. |
-| **10. Demonstration & Viva Voce** | **10** | 12 technical viva questions and detailed model answers provided in notebook and report. |
-
----
-
 ##  Included Test Cases
 
 ### Test Case 1: Healthy Low-Risk Profile
